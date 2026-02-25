@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XEGAA Nyam — Premium Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== TOAST CONTAINER ===== -->
+  <div id="toast-container" aria-live="polite"></div>
+
+  <!-- ===== LOADING OVERLAY ===== -->
+  <div id="loading-overlay" class="loading-overlay hidden">
+    <div class="loading-spinner">
+      <div class="spinner-ring"></div>
+      <p>Memproses...</p>
+    </div>
+  </div>
+
+  <!-- ===== MODAL OVERLAY ===== -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div id="modal-content" class="modal-content"></div>
+  </div>
+
+  <!-- ===== STICKY HEADER ===== -->
+  <header id="app-header" class="app-header">
+    <div class="header-inner container">
+      <a href="#" class="logo" data-nav="home">
+        <span class="logo-icon">🌙</span>
+        <span class="logo-text">XEGAA Nyam</span>
+      </a>
+      <nav class="desktop-nav" id="desktop-nav">
+        <a href="#" data-nav="home" class="nav-link">Beranda</a>
+        <a href="#" data-nav="menu" class="nav-link">Menu</a>
+        <a href="#" data-nav="orders" class="nav-link">Pesanan</a>
+        <a href="#" data-nav="profile" class="nav-link">Profil</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-icon dark-toggle" id="dark-toggle" title="Toggle Theme" aria-label="Toggle dark mode">
+          <span class="icon-moon">🌙</span>
+          <span class="icon-sun">☀️</span>
+        </button>
+        <button class="btn-icon cart-btn" id="cart-btn" aria-label="Keranjang belanja">
+          🛒
+          <span class="cart-badge" id="cart-badge" hidden>0</span>
+        </button>
+        <div id="auth-actions" class="auth-actions"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MINI CART (Desktop) ===== -->
+  <div id="mini-cart" class="mini-cart hidden">
+    <div class="mini-cart-header">
+      <h3>Keranjang</h3>
+      <button class="mini-cart-close" id="mini-cart-close">✕</button>
+    </div>
+    <div id="mini-cart-items" class="mini-cart-items"></div>
+    <div class="mini-cart-footer" id="mini-cart-footer"></div>
+  </div>
+
+  <!-- ===== MAIN APP ===== -->
+  <main id="app" class="app-main"></main>
+
+  <!-- ===== MOBILE BOTTOM SHEET CART ===== -->
+  <div id="bottom-sheet-overlay" class="bottom-sheet-overlay hidden"></div>
+  <div id="bottom-cart" class="bottom-cart hidden">
+    <div class="bottom-cart-handle"></div>
+    <div class="bottom-cart-header">
+      <h3>Keranjang Belanja</h3>
+      <button id="bottom-cart-close" class="mini-cart-close">✕</button>
+    </div>
+    <div id="bottom-cart-items" class="bottom-cart-items"></div>
+    <div id="bottom-cart-footer" class="bottom-cart-footer"></div>
+  </div>
+
+  <!-- ===== MOBILE BOTTOM NAV ===== -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav">
+    <button class="bottom-nav-item active" data-nav="home">
+      <span class="nav-icon">🏠</span>
+      <span>Beranda</span>
+    </button>
+    <button class="bottom-nav-item" data-nav="menu">
+      <span class="nav-icon">🍽️</span>
+      <span>Menu</span>
+    </button>
+    <button class="bottom-nav-item" data-nav="orders">
+      <span class="nav-icon">📋</span>
+      <span>Pesanan</span>
+    </button>
+    <button class="bottom-nav-item" data-nav="profile">
+      <span class="nav-icon">👤</span>
+      <span>Profil</span>
+    </button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
